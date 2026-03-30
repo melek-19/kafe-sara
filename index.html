@@ -1,1 +1,481 @@
-kahvelerimiz çok güzel
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kahve Durağı - İstanbul Kadıköy'de her yudumda bir hikaye. Özel kahveler, tatlılar ve sıcak bir atmosfer.">
+    <meta name="keywords" content="kahve, kafe, kadıköy, istanbul, restoran, kahve durağı">
+    <title>Kahve Durağı | Her Yudumda Bir Hikaye</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Raleway:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">☕</span>
+                <span class="logo-text">Kahve Durağı</span>
+            </a>
+            <button id="nav-toggle" class="nav-toggle" aria-label="Menüyü aç/kapat">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul id="nav-menu" class="nav-menu">
+                <li><a href="#hero" class="nav-link active">Ana Sayfa</a></li>
+                <li><a href="#about" class="nav-link">Hakkımızda</a></li>
+                <li><a href="#menu" class="nav-link">Menü</a></li>
+                <li><a href="#gallery" class="nav-link">Galeri</a></li>
+                <li><a href="#contact" class="nav-link">İletişim</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <img src="images/hero.png" alt="Kahve Durağı İç Mekan" loading="eager">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">EST. 2018 — İstanbul, Kadıköy</div>
+            <h1 class="hero-title">
+                <span class="title-line">Kahve</span>
+                <span class="title-line title-accent">Durağı</span>
+            </h1>
+            <p class="hero-slogan">Her yudumda bir hikaye</p>
+            <div class="hero-divider">
+                <span class="divider-dot"></span>
+                <span class="divider-line"></span>
+                <span class="divider-icon">☕</span>
+                <span class="divider-line"></span>
+                <span class="divider-dot"></span>
+            </div>
+            <a href="#menu" class="hero-cta">Menümüzü Keşfedin</a>
+        </div>
+        <div class="hero-scroll">
+            <span>Aşağı Kaydır</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Hikayemiz</span>
+                <h2 class="section-title">Hakkımızda</h2>
+                <div class="section-divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-icon">✦</span>
+                    <span class="divider-line"></span>
+                </div>
+            </div>
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <img src="images/gallery3.png" alt="Kahve Durağı Atmosfer">
+                    <div class="about-image-badge">
+                        <span class="badge-year">2018</span>
+                        <span class="badge-text">yılından beri</span>
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <h3 class="about-subtitle">Bir Fincan Kahvenin<br><em>Anlattığı Hikaye</em></h3>
+                    <p class="about-text">
+                        2018 yılında Kadıköy'ün kalbinde küçük bir hayalle açılan <strong>Kahve Durağı</strong>, 
+                        kısa sürede İstanbul'un en sevilen buluşma noktalarından biri haline geldi. Çekirdeklerimizi 
+                        dünyanın dört bir yanından özenle seçiyor, her fincanı tutkuyla hazırlıyoruz.
+                    </p>
+                    <p class="about-text">
+                        Amacımız sadece kahve servisi yapmak değil; insanların bir araya geldiği, hikayelerin 
+                        paylaşıldığı, zamanın yavaşladığı özel bir alan yaratmak. Sıcak atmosferimiz ve 
+                        samimi ekibimizle her ziyaretinizi unutulmaz kılmayı hedefliyoruz.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="7">0</span>
+                            <span class="stat-label">Yıllık Deneyim</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="50">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Çeşit Kahve</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="10000">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Mutlu Müşteri</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Lezzetler</span>
+                <h2 class="section-title">Menümüz</h2>
+                <div class="section-divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-icon">✦</span>
+                    <span class="divider-line"></span>
+                </div>
+            </div>
+
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="kahveler">
+                    <span class="tab-icon">☕</span>
+                    <span class="tab-text">Kahveler</span>
+                </button>
+                <button class="menu-tab" data-category="tatlilar">
+                    <span class="tab-icon">🍰</span>
+                    <span class="tab-text">Tatlılar</span>
+                </button>
+                <button class="menu-tab" data-category="atistirmaliklar">
+                    <span class="tab-icon">🥐</span>
+                    <span class="tab-text">Atıştırmalıklar</span>
+                </button>
+            </div>
+
+            <div class="menu-content">
+                <!-- Kahveler -->
+                <div class="menu-category active" id="cat-kahveler">
+                    <div class="menu-items-grid">
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Türk Kahvesi</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺45</span>
+                            </div>
+                            <p class="item-desc">Geleneksel yöntemle pişirilen, köpüklü Türk kahvesi</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Espresso</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺50</span>
+                            </div>
+                            <p class="item-desc">Yoğun aromalı, tek shot İtalyan espresso</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Cappuccino</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺65</span>
+                            </div>
+                            <p class="item-desc">Kadifemsi süt köpüğü ile hazırlanan klasik İtalyan lezzeti</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Latte</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺70</span>
+                            </div>
+                            <p class="item-desc">Espresso ve buharla ısıtılmış sütün muhteşem uyumu</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Mocha</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺75</span>
+                            </div>
+                            <p class="item-desc">Çikolata ve espresso tutkunları için vazgeçilmez</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">V60 Filtre Kahve</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺80</span>
+                            </div>
+                            <p class="item-desc">Özel çekirdeklerden, elle demlenen filtre kahve</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Cold Brew</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺75</span>
+                            </div>
+                            <p class="item-desc">24 saat soğuk demlenen, yumuşak içimli kahve</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Affogato</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺85</span>
+                            </div>
+                            <p class="item-desc">Vanilyalı dondurma üzerine sıcak espresso shot</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tatlılar -->
+                <div class="menu-category" id="cat-tatlilar">
+                    <div class="menu-items-grid">
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">San Sebastian Cheesecake</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺120</span>
+                            </div>
+                            <p class="item-desc">Kremalı ve karamelize üstü ile efsane cheesecake</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Tiramisu</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺110</span>
+                            </div>
+                            <p class="item-desc">İtalyan usulü, mascarpone peynirli klasik</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Brownie</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺90</span>
+                            </div>
+                            <p class="item-desc">Sıcak servis, dondurma eşliğinde çikolatalı brownie</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Magnolia</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺100</span>
+                            </div>
+                            <p class="item-desc">Hafif ve kremamsı, New York tarzı magnolia tatlısı</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Çikolatalı Sufle</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺115</span>
+                            </div>
+                            <p class="item-desc">Ortası akışkan, sıcak servis edilen sufle</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Waffle</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺95</span>
+                            </div>
+                            <p class="item-desc">Mevsim meyveleri ve çikolata sosu ile servis</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Atıştırmalıklar -->
+                <div class="menu-category" id="cat-atistirmaliklar">
+                    <div class="menu-items-grid">
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Avokadolu Tost</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺110</span>
+                            </div>
+                            <p class="item-desc">Ekşi mayalı ekmek üzerinde avokado ve poşe yumurta</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Croissant</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺65</span>
+                            </div>
+                            <p class="item-desc">Tereyağlı, taze pişmiş Fransız kruvasanı</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Sandviç</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺120</span>
+                            </div>
+                            <p class="item-desc">Hindi füme, roka ve cheddar peynirli sandviç</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Granola Bowl</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺95</span>
+                            </div>
+                            <p class="item-desc">Yoğurt, ev yapımı granola ve taze meyveler</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Açma & Poğaça</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺40</span>
+                            </div>
+                            <p class="item-desc">Günlük taze pişirilen geleneksel lezzetler</p>
+                        </div>
+                        <div class="menu-item reveal-up">
+                            <div class="item-header">
+                                <h4 class="item-name">Cookie</h4>
+                                <span class="item-dots"></span>
+                                <span class="item-price">₺55</span>
+                            </div>
+                            <p class="item-desc">Çikolata parçacıklı, ev yapımı yumuşak kurabiye</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Atmosfer</span>
+                <h2 class="section-title">Galeri</h2>
+                <div class="section-divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-icon">✦</span>
+                    <span class="divider-line"></span>
+                </div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-tall reveal-up">
+                    <img src="images/hero.png" alt="Kahve Durağı İç Mekan" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">İç Mekan</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up">
+                    <img src="images/gallery1.png" alt="Latte Art" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Latte Art</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up">
+                    <img src="images/gallery2.png" alt="Taze Kahvaltılıklar" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Taze Lezzetler</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-wide reveal-up">
+                    <img src="images/gallery3.png" alt="Rahat Koltuklar" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Rahat Ortam</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #5c3d2e, #8b6914);">
+                        <span class="placeholder-icon">☕</span>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Barista</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #8b6914, #c49b3c);">
+                        <span class="placeholder-icon">🌇</span>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Teras</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Bize Ulaşın</span>
+                <h2 class="section-title">Konum & İletişim</h2>
+                <div class="section-divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-icon">✦</span>
+                    <span class="divider-line"></span>
+                </div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-map reveal-left">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12042.089421549055!2d29.02478!3d40.9903!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab868e15fb6b7%3A0xf8d5e0da4e879c03!2sKad%C4%B1k%C3%B6y%2C%20Istanbul!5e0!3m2!1str!2str!4v1680000000000!5m2!1str!2str"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; border-radius: 16px;" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        title="Kahve Durağı Konum">
+                    </iframe>
+                </div>
+                <div class="contact-info reveal-right">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <div class="info-details">
+                            <h4>Adres</h4>
+                            <p>Caferağa Mahallesi, Moda Caddesi<br>No: 42, Kadıköy / İstanbul</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <div class="info-details">
+                            <h4>Telefon</h4>
+                            <p><a href="tel:+902163001234">+90 (216) 300 12 34</a></p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-details">
+                            <h4>E-posta</h4>
+                            <p><a href="mailto:info@kahveduragi.com">info@kahveduragi.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🕐</div>
+                        <div class="info-details">
+                            <h4>Çalışma Saatleri</h4>
+                            <p>Her gün: <strong>08:00 — 22:00</strong></p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📶</div>
+                        <div class="info-details">
+                            <h4>Wi-Fi</h4>
+                            <p>Ücretsiz yüksek hızlı internet</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-logo">☕ Kahve Durağı</span>
+                    <p class="footer-slogan">Her yudumda bir hikaye</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link" aria-label="Instagram" title="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="m16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Facebook" title="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter" title="Twitter / X">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="WhatsApp" title="WhatsApp">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kahve Durağı. Tüm hakları saklıdır.</p>
+                <p class="footer-made">İstanbul, Kadıköy'den ☕ ile yapılmıştır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
